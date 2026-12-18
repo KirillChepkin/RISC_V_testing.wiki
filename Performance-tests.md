@@ -1,6 +1,6 @@
 This page presents the results of performance testing conducted through repeated attempts to determine bottlenecks and ways of their optimisation and conclusions derived from them.
 
-All performance tests are placed in tests/performance and added to ctest in tests/performance/CMakeLists.txt. They were compiled using g++ (Bianbu 13.2.0-23ubuntu4bb3) 13.2.0 (exact compilation commands can be viewed using standard CMake tools) with -O0 optimisation flag and run on the RISCV machine with SpacemiT(R) X60 processor running Bianbu 2.2.1. Processor's supported VLEN is 256 bits. Time measurement was done using perf Linux utility and is presented in CPU cycles. Programs process three colour components each containing 64 pixels.
+All performance tests are placed in tests/performance and added to ctest in tests/performance/CMakeLists.txt. They were compiled using g++ (Bianbu 13.2.0-23ubuntu4bb3) 13.2.0 (exact compilation commands can be viewed using standard CMake tools) with -O0 optimisation flag and run on the RISCV machine with SpacemiT(R) X60 processor running Bianbu 2.2.1. Processor's supported VLEN is 256 bits. Time measurement was done using perf Linux utility and is presented in CPU cycles. Programs process three colour components containing 10000 blocks 64 pixels each.
 
 Tests are grouped together by intrinsics being tested.
 
