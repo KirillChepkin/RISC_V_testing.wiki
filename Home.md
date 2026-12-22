@@ -1,1 +1,1 @@
-Welcome to the RISC_V_testing wiki!
+Instructions on how to build and launch the project.
